@@ -4,7 +4,7 @@ using UnityEngine;
 public class HelloWorld : MonoBehaviour
 {
    //Start is called before the first frame update 
-     void start()
+     void Start()
     {
        //Output to the console greetings to the world 
         print("Hello, World");
